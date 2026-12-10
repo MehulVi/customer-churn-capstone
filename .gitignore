@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# files created when the analysis scripts are re-run inside src/
+src/*.pkl
+src/results_*.json
+src/cv_baseline.json
+src/listings.json
+src/novatel_customers_raw.csv
+src/fig/

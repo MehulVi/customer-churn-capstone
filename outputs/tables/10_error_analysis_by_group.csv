@@ -1,0 +1,15 @@
+dimension,seg,n,churners,rate,tp,fn,fp,recall,precision
+contract,Month-to-month,547,229,41.9,191,38,133,83.4,59.0
+contract,One year,223,21,9.4,2,19,10,9.5,16.7
+contract,Two year,230,13,5.7,0,13,2,0.0,0.0
+tenure_group,0-12,333,144,43.2,114,30,80,79.2,58.8
+tenure_group,13-24,275,76,27.6,58,18,40,76.3,59.2
+tenure_group,25-48,246,36,14.6,20,16,25,55.6,44.4
+tenure_group,49-72,146,7,4.8,1,6,0,14.3,100.0
+internet_service,DSL,352,65,18.5,30,35,36,46.2,45.5
+internet_service,Fiber optic,420,169,40.2,151,18,90,89.3,62.7
+internet_service,No,228,29,12.7,12,17,19,41.4,38.7
+payment_method,Bank auto-debit,213,48,22.5,33,15,26,68.8,55.9
+payment_method,Cash or cheque,262,90,34.4,72,18,45,80.0,61.5
+payment_method,Credit card auto-pay,205,41,20.0,26,15,32,63.4,44.8
+payment_method,UPI,320,84,26.2,62,22,42,73.8,59.6

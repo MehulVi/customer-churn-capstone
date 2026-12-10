@@ -1,0 +1,10 @@
+id,q,test,stat,dof,p,effect
+T1,Does churn differ by contract type?,Chi-square,737.9246675898651,2.0,5.7768940525805975e-161,Cramér's V = 0.38
+T2,Does churn differ by payment method?,Chi-square,50.934092654839546,3.0,5.05283662127246e-11,Cramér's V = 0.10
+T3,Does churn differ by internet service?,Chi-square,378.56702875350004,2.0,6.240425328991449e-83,Cramér's V = 0.28
+T4,Is churn higher after a recent price rise?,Chi-square,4.240877484635993,1.0,0.03946176634732434,Cramér's V = 0.03
+T5,Is churn different with or without tech support?,Chi-square,204.63424395907288,2.0,3.666388821100541e-45,Cramér's V = 0.20
+T6,Do churners have a shorter tenure?,Welch t-test,-27.187707259614836,,8.615542787006005e-149,-13.2 months (95% CI -14.1 to -12.2)
+T7,Do churners pay different monthly charges?,Mann–Whitney,3201692.5,,2.7463272183560602e-67,median Rs 1045 vs Rs 850
+T8,Do more support calls go with churn?,Spearman correlation,0.2117015744006972,,9.134953247668866e-52,rho = 0.21
+T9,Does higher satisfaction go with less churn?,Spearman correlation,-0.20477305935522444,,5.920801878449704e-45,rho = -0.20

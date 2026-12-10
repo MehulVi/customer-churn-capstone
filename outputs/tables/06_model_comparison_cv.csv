@@ -1,0 +1,6 @@
+model,cv_roc_auc,cv_roc_auc_sd,cv_pr_auc,cv_recall,cv_precision,cv_f1,train_roc_auc
+Baseline (always No),0.5,0.0,0.263,0.0,0.0,0.0,0.5
+Logistic regression,0.8379,0.0186,0.6508,0.7766,0.5165,0.6202,0.8479
+Decision tree,0.806,0.0212,0.5848,0.7338,0.4972,0.5925,0.8472
+Random forest,0.8299,0.0161,0.6292,0.6464,0.5743,0.6078,0.957
+Gradient boosting,0.8304,0.013,0.6278,0.731,0.5281,0.6129,0.936

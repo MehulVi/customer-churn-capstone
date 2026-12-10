@@ -1,0 +1,5 @@
+segment,n,churn,tenure,monthly,addons,calls,sat,gb,m2m,fiber,share,churn_share
+Mainstream internet users,1825,28.77,15.83,993.6,1.61,0.33,4.13,143.0,60.66,52.55,36.5,39.92
+Basic mobile users,1280,15.0,23.9,331.28,0.01,0.6,3.79,20.0,54.45,0.39,25.6,14.6
+Unhappy heavy users,1096,49.91,18.4,1046.72,1.39,1.79,2.93,167.8,70.35,75.64,21.92,41.6
+Loyal long-tenure customers,799,6.38,56.54,934.55,1.61,0.45,3.79,133.7,11.01,44.31,15.98,3.88

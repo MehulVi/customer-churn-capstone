@@ -1,0 +1,7 @@
+id,recommendation,owner,expected_impact,kpi_and_target,start
+R1,Run a model-guided retention campaign with a control group,Head of retention + data team,"Rs 99,127 to Rs 114,217 net per 1,000 customers per window (test result)","Save rate >= 30% vs control; net >= Rs 100,000 per 1,000",2027-01-04
+R2,Move month-to-month fiber customers to one-year plans,Marketing manager,"About 25 churners prevented, worth about Rs 102,078 per window before incentive cost (what-if, half of gap assumed real)",Conversion >= 10% in 90 days; group churn below 50%,2027-02-05
+R3,Call customers with early warning signs within 48 hours,Customer-care manager,"About Rs 119,215 net per 5,000 customers per window",Calls within 48 h >= 90%; flagged churn below 40%,2027-02-01
+R4,Build a first-year onboarding programme,Customer care with marketing,"About Rs 71,871 net per window if first-year churn falls by one tenth",First-year churn below 38%,2027-03-01
+R5,Encourage auto-pay and digital payment,Finance with marketing,"About Rs 38,729 per window before cashback cost (what-if)",Auto-pay share from 41.4% to 45%,2027-04-01
+R6,"Monitor, test and improve the model every month",Data team,Protects the value of R1,Top-decile hit rate >= 60%; ROC-AUC >= 0.80 on new data,2027-01

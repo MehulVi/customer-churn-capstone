@@ -1,0 +1,13 @@
+feature,mean,sd
+contract,0.0943,0.0108
+tenure_months,0.0505,0.0073
+internet_service,0.0182,0.003
+monthly_charges,0.0116,0.0034
+satisfaction_score,0.0105,0.0036
+auto_pay,0.0062,0.0017
+tech_support,0.006,0.0032
+late_payments_6m,0.0054,0.002
+support_calls_90d,0.0031,0.0016
+total_charges,0.0024,0.0012
+tenure_group,0.0022,0.0017
+device_protection,0.0021,0.0007

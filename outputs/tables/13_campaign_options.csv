@@ -1,0 +1,8 @@
+name,contacted,churners,precision,recall,cost,saved,value,net
+Do nothing,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+Contact everyone,1000,263,26.3,100.0,300000.0,78.9,273396.6,-26603.4
+Contact all month-to-month,547,229,41.9,87.1,164100.0,68.7,239733.0,75633.0
+Contact month-to-month fiber,245,151,61.6,57.4,73500.0,45.3,182860.2,109360.2
+Model: top 20% of scores,200,136,68.0,51.7,60000.0,40.8,159127.2,99127.2
+Model: score above threshold,338,193,57.1,73.4,101400.0,57.9,215616.6,114216.6
+Perfect foresight (upper limit),263,263,100.0,100.0,78900.0,78.9,273396.6,194496.6

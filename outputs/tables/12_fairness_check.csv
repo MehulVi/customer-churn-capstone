@@ -1,0 +1,5 @@
+group,value,n,rate,auc,recall,precision,contact
+Gender,Female,514,25.875,0.84,72.932,58.084,32.49
+Gender,Male,486,26.749,0.848,73.846,56.14,35.185
+Senior citizen,0,943,26.405,0.843,73.494,56.832,34.146
+Senior citizen,1,57,24.561,0.852,71.429,62.5,28.07

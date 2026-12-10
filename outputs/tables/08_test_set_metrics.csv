@@ -1,0 +1,6 @@
+model,threshold,roc_auc,pr_auc,accuracy,precision,recall,f1,tp,fp,fn,tn,net_value_rs
+Logistic regression (chosen),0.5,0.8441,0.6717,0.758,0.5262,0.8023,0.6355,,,,,
+Gradient boosting,0.5,0.8421,0.661,0.763,0.5335,0.7871,0.6359,,,,,
+Random forest,0.5,0.8306,0.6307,0.794,0.6,0.6502,0.6241,,,,,
+"Logistic regression, default threshold",0.5,0.8441,0.6717,0.758,0.5262,0.8023,0.6355,211.0,190.0,52.0,547.0,108439.0
+"Logistic regression, chosen threshold",0.57,0.8441,0.6717,0.785,0.571,0.7338,0.6423,193.0,145.0,70.0,592.0,114217.0

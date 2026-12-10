@@ -1,0 +1,26 @@
+customer_id,churn_score,contact,top_reasons,rank
+NT10459,0.875,Yes,"contract_Month-to-month, tenure_months, internet_service_Fiber optic",1
+NT11609,0.866,Yes,"contract_Month-to-month, tenure_months, internet_service_Fiber optic",2
+NT14840,0.825,Yes,"contract_Month-to-month, internet_service_Fiber optic, tenure_months",3
+NT10541,0.738,Yes,"satisfaction_score, internet_service_Fiber optic, tenure_months",4
+NT13852,0.703,Yes,"contract_Month-to-month, satisfaction_score, tech_support_No",5
+NT13100,0.673,Yes,"contract_Month-to-month, internet_service_Fiber optic, satisfaction_score",6
+NT12204,0.649,Yes,"contract_Month-to-month, tenure_months, tech_support_No",7
+NT13508,0.595,Yes,"contract_Month-to-month, tenure_months, payment_method_Cash or cheque",8
+NT12753,0.589,Yes,"contract_Month-to-month, tenure_months, satisfaction_score",9
+NT10792,0.504,No,"contract_Month-to-month, tenure_months, tech_support_No",10
+NT14573,0.463,No,"late_payments_6m, satisfaction_score, tech_support_No",11
+NT11303,0.406,No,"satisfaction_score, late_payments_6m, tech_support_No",12
+NT11042,0.349,No,"contract_Month-to-month, tenure_months, auto_pay",13
+NT12660,0.33,No,"satisfaction_score, late_payments_6m, support_calls_90d",14
+NT14720,0.323,No,"tenure_months, tech_support_No, payment_method_Cash or cheque",15
+NT13548,0.304,No,"contract_Month-to-month, price_rise, auto_pay",16
+NT10359,0.19,No,"payment_method_Cash or cheque, auto_pay, late_payments_6m",17
+NT11956,0.184,No,"satisfaction_score, payment_method_Cash or cheque, auto_pay",18
+NT14108,0.183,No,"internet_service_Fiber optic, tech_support_No, support_calls_90d",19
+NT10942,0.17,No,"internet_service_Fiber optic, tech_support_No, monthly_charges",20
+NT14942,0.078,No,"payment_method_Cash or cheque, auto_pay, late_payments_6m",21
+NT13269,0.07,No,"auto_pay, paperless_billing_Yes, online_security_No",22
+NT12142,0.022,No,"tenure_group_49-72, auto_pay, num_addons",23
+NT10716,0.013,No,"tenure_group_49-72, monthly_charges, paperless_billing_Yes",24
+NT14632,0.011,No,"tenure_group_49-72, monthly_charges, auto_pay",25

@@ -116,5 +116,3 @@ Python, pandas, NumPy, SciPy, scikit-learn, Matplotlib, Seaborn, Jupyter.
 ## Author
 
 Mehul Vishwakarma, Data Analyst Intern, Yuva Intern. Task 6: Final Data Science Capstone Project.
-
-Released under the MIT License (see `LICENSE`).

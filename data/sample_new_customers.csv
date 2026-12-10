@@ -1,0 +1,26 @@
+customer_id,gender,age,city,tenure_months,contract,phone_service,internet_service,online_security,tech_support,device_protection,streaming_tv,payment_method,paperless_billing,monthly_charges,total_charges,support_calls_90d,late_payments_6m,data_usage_gb,satisfaction_score
+NT10792,Female,48,Bengaluru,2,Month-to-month,Yes,DSL,No,No,Yes,Yes,Credit card auto-pay,No,935.0,1889.0,0,0,75.3,4.0
+NT14720,Male,50,Bengaluru,13,One year,Yes,DSL,No,No,No,Yes,Cash or cheque,Yes,800.0,10240.0,0,1,120.1,4.0
+NT10459,Female,30,Mumbai,1,Month-to-month,Yes,Fiber optic,No,No,Yes,Yes,Bank auto-debit,Yes,1210.0,1199.0,0,1,216.0,4.0
+NT10942,Female,56,Chennai,38,Two year,Yes,Fiber optic,Yes,No,Yes,Yes,UPI,Yes,1160.0,44113.0,1,0,249.1,4.0
+NT14573,Female,37,Mumbai,19,Two year,Yes,DSL,No,No,No,Yes,Cash or cheque,Yes,920.0,15859.0,0,3,105.8,3.0
+NT14942,Female,43,Mumbai,26,Two year,Yes,DSL,No,Yes,No,Yes,Cash or cheque,No,865.0,22170.0,0,1,693.1,4.0
+NT11956,Female,39,Mumbai,23,One year,Yes,DSL,No,Yes,Yes,No,Cash or cheque,No,885.0,20098.0,0,0,31.9,3.0
+NT14108,Male,35,Hyderabad,45,Two year,Yes,Fiber optic,No,No,Yes,No,Cash or cheque,No,940.0,42626.0,2,0,167.4,4.0
+NT12142,Female,39,Delhi,56,Two year,Yes,No,No internet service,No internet service,No internet service,No internet service,UPI,Yes,280.0,15526.0,0,0,51.1,5.0
+NT11303,Male,59,Chennai,29,Two year,Yes,DSL,No,No,Yes,Yes,Cash or cheque,No,1020.0,27234.0,0,2,150.9,2.0
+NT13548,Male,27,Delhi,36,Month-to-month,Yes,No,No internet service,No internet service,No internet service,No internet service,UPI,Yes,335.0,11160.0,0,0,98.7,4.0
+NT14632,Female,35,Mumbai,71,Two year,Yes,DSL,Yes,Yes,Yes,Yes,UPI,Yes,1045.0,75040.0,0,0,71.9,5.0
+NT10541,Male,53,Bengaluru,11,One year,Yes,Fiber optic,Yes,No,No,Yes,Bank auto-debit,No,1150.0,12511.0,1,1,562.2,1.0
+NT13100,Female,52,Delhi,25,Month-to-month,Yes,Fiber optic,No,No,Yes,No,Credit card auto-pay,No,1020.0,25550.0,0,0,116.4,3.0
+NT10359,Female,48,Delhi,22,One year,Yes,No,No internet service,No internet service,No internet service,No internet service,Cash or cheque,Yes,300.0,6592.0,0,1,13.5,4.0
+NT11609,Male,38,Mumbai,3,Month-to-month,Yes,Fiber optic,No,No,No,No,Credit card auto-pay,Yes,960.0,2925.0,1,0,126.3,3.0
+NT11042,Female,54,Bengaluru,9,Month-to-month,Yes,No,No internet service,No internet service,No internet service,No internet service,UPI,No,295.0,2678.0,0,0,5.0,4.0
+NT13269,Female,19,Bengaluru,42,One year,Yes,DSL,No,Yes,No,No,UPI,Yes,760.0,32245.0,1,0,118.7,4.0
+NT13508,Male,23,Mumbai,11,Month-to-month,Yes,DSL,No,Yes,Yes,No,Cash or cheque,Yes,875.0,9447.0,0,1,271.1,4.0
+NT12204,Male,37,Mumbai,6,Month-to-month,Yes,DSL,No,No,No,Yes,UPI,No,845.0,5103.0,0,1,156.0,4.0
+NT12660,Female,41,Bengaluru,36,Two year,Yes,DSL,No,No,No,No,UPI,Yes,675.0,24674.0,3,2,89.8,2.0
+NT14840,Male,18,Delhi,11,Month-to-month,Yes,Fiber optic,No,No,No,Yes,Bank auto-debit,No,1140.0,12563.0,1,0,139.7,3.0
+NT10716,Male,35,Bengaluru,52,Two year,Yes,DSL,Yes,Yes,Yes,Yes,Bank auto-debit,Yes,1065.0,54316.0,0,0,211.4,5.0
+NT13852,Female,29,Mumbai,17,Month-to-month,Yes,DSL,No,No,No,No,Credit card auto-pay,Yes,700.0,11709.0,1,1,57.9,2.0
+NT12753,Male,44,Hyderabad,8,Month-to-month,Yes,DSL,No,No,No,Yes,Credit card auto-pay,No,810.0,6602.0,1,0,120.9,3.0
